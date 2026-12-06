@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# Configuração do Firebase: entregue ao docente por canal reservado, nunca no repositório
+google-services.json
+*.jks
+*.keystore

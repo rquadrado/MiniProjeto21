@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marca da app: o "anel do dia" a passar do verde ao vermelho, com o marcador no fim -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group
+        android:pivotX="24"
+        android:pivotY="24"
+        android:rotation="-90">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M41,24 A17,17 0 1,1 32.5,9.28"
+            android:strokeWidth="6"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:centerX="24"
+                    android:centerY="24"
+                    android:type="sweep">
+                    <item android:color="#FF5BE49B" android:offset="0" />
+                    <item android:color="#FFB9E065" android:offset="0.33" />
+                    <item android:color="#FFF7B944" android:offset="0.6" />
+                    <item android:color="#FFFF6A3D" android:offset="0.84" />
+                    <item android:color="#FFFF6A3D" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:fillColor="#FF13263A"
+            android:pathData="M30.3,9.28 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    </group>
+</vector>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- "Papel de mapa": fundo frio, tinta azul-marinho de mapa de transportes -->
+    <color name="bg">#F2F4F1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_2">#E6EBE6</color>
+    <color name="line">#D5DCD6</color>
+    <color name="outline">#B7C2BA</color>
+    <color name="text">#13263A</color>
+    <color name="text_2">#4E5D6B</color>
+    <color name="text_3">#66737F</color>
+    <color name="on_light">#FFFFFF</color>
+
+    <!-- Escala de emissões: limpo → alto (para linhas, barras e pontos) -->
+    <color name="sev_limpo">#1E8A5A</color>
+    <color name="sev_baixo">#7FA32B</color>
+    <color name="sev_moderado">#D99A14</color>
+    <color name="sev_alto">#C4432A</color>
+
+    <!-- Versões escuras, para texto (contraste ≥ 4,5:1 em branco e nos fundos claros) -->
+    <color name="sev_limpo_text">#156B45</color>
+    <color name="sev_baixo_text">#4F6A14</color>
+    <color name="sev_moderado_text">#7A4E00</color>
+    <color name="sev_alto_text">#A3351F</color>
+
+    <!-- Fundos claros das etiquetas -->
+    <color name="sev_limpo_bg">#DDF0E5</color>
+    <color name="sev_baixo_bg">#EBF2D6</color>
+    <color name="sev_moderado_bg">#FBEBC8</color>
+    <color name="sev_alto_bg">#F8DCD4</color>
+
+    <color name="ic_launcher_bg">#13263A</color>
+</resources>

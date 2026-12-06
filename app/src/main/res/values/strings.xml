@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pegada</string>
+    <string name="app_full_name">Calculadora de Pegada Ecológica</string>
+
+    <!-- Boas-vindas -->
+    <string name="welcome_question">Quanto CO₂ geraram hoje as tuas viagens?</string>
+    <string name="welcome_text">Não gerimos o que não medimos. A Pegada deteta as tuas deslocações sozinha e mostra o impacto numa cor, sem jargão.</string>
+    <string name="scale_title">Quanto CO₂ emite cada quilómetro</string>
+    <string name="mode_walk">A pé</string>
+    <string name="mode_bike">Bicicleta</string>
+    <string name="mode_transit">Transportes</string>
+    <string name="mode_car">Carro</string>
+    <string name="factor_zero">0 g/km</string>
+    <string name="factor_transit">60 g/km</string>
+    <string name="factor_car">170 g/km</string>
+    <string name="start">Começar</string>
+    <string name="have_account">Já tenho conta</string>
+    <string name="step_2_of_2">Passo 2 de 2</string>
+    <string name="perm_title">Para medir sem esforço</string>
+    <string name="perm_intro">A Pegada precisa de três permissões para reconhecer as viagens sem teres de registar nada.</string>
+    <string name="perm_location">Localização</string>
+    <string name="perm_location_why">Saber por onde passaste e que distância fizeste.</string>
+    <string name="perm_activity">Atividade física</string>
+    <string name="perm_activity_why">Distinguir se foste a pé, de bicicleta, de transportes ou de carro.</string>
+    <string name="perm_notifications">Notificações</string>
+    <string name="perm_notifications_why">Avisar-te de trocas que poupam CO₂ e de desafios cumpridos.</string>
+    <string name="privacy_promise">Os teus trajetos ficam guardados no teu telemóvel.</string>
+    <string name="continue_">Continuar</string>
+
+    <!-- Login -->
+    <string name="login_title">Entrar</string>
+    <string name="register_title">Criar conta</string>
+    <string name="login_subtitle">As tuas viagens ficam só neste telemóvel. Para a liga, partilhamos apenas o total de CO₂ da semana.</string>
+    <string name="login_tab_login">Entrar</string>
+    <string name="login_tab_register">Criar conta</string>
+    <string name="email">Email</string>
+    <string name="password">Palavra-passe</string>
+    <string name="login_submit">Entrar</string>
+    <string name="register_submit">Criar conta</string>
+    <string name="demo_kicker">Demonstração</string>
+    <string name="login_demo_hint">Conta de teste: demo@pegada.app, palavra-passe pegada123. Se ainda não existir, é criada na primeira vez.</string>
+    <string name="use_demo">Entrar com a conta de demonstração</string>
+
+    <!-- Navegação -->
+    <string name="nav_today">Hoje</string>
+    <string name="nav_evolution">Evolução</string>
+    <string name="nav_swaps">Trocas</string>
+    <string name="nav_league">Liga</string>
+
+    <!-- Hoje -->
+    <string name="profile">Perfil e meta</string>
+        <string name="over_goal">Acima da meta</string>
+    <string name="goal_line">%1$s da tua meta diária de %2$s</string>
+    <string name="day_kg">%1$s kg de CO₂ hoje</string>
+    <string name="week_line">Semana: %1$s de %2$s</string>
+    <string name="mode_kg">%1$s, %2$s</string>
+    <string name="km_in_minutes">%1$s em %2$s</string>
+    <string name="ring_description">%1$s de CO₂ hoje, %2$s da meta diária, %3$s</string>
+    <string name="this_week">Esta semana</string>
+                <string name="detection">Deteção automática</string>
+    <string name="detection_on">Ligada. Na simulação chega uma viagem nova a cada 8 s.</string>
+    <string name="detection_off">Desligada</string>
+    <string name="day_line">Linha do dia</string>
+    <plurals name="trips_count">
+        <item quantity="one">%d viagem</item>
+        <item quantity="other">%d viagens</item>
+    </plurals>
+    <string name="leg_description">%1$s, %2$s, %3$s de CO₂, %4$s</string>
+    <string name="no_trips_today">Ainda não há viagens hoje. Liga a deteção automática ou regista uma viagem.</string>
+    <string name="trade_of_day">Troca do dia</string>
+    <string name="saving_per_trip">%1$s por viagem</string>
+    <string name="trade_detail_slower">%1$s: cerca de %2$d min, só mais %3$d min.</string>
+    <string name="trade_detail_same">%1$s: cerca de %2$d min, sem perder tempo.</string>
+    <string name="accept_challenge">Aceitar desafio</string>
+    <string name="challenge_on">Desafio aceite</string>
+    <string name="challenge_accepted">Desafio aceite. Faz a troca e a app reconhece-a sozinha.</string>
+    <string name="see">Ver</string>
+    <string name="see_all">Ver todas</string>
+    <string name="add_trip">Registar viagem</string>
+    <string name="add_trip_short">Registar</string>
+    <string name="origin">Origem</string>
+    <string name="destination">Destino</string>
+    <string name="distance_km">Distância (km)</string>
+    <string name="duration_min">Duração (min)</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Perfil e meta -->
+    <string name="session_started">Sessão iniciada</string>
+    <string name="weekly_goal">Meta semanal de CO₂</string>
+    <string name="goal_daily">≈ %1$s por dia</string>
+    <string name="goal_explanation" formatted="false">A meta define as cores de cada dia: abaixo de 25% é limpo, até 75% é baixo, até 100% é moderado e acima disso é alto.</string>
+    <string name="logout">Terminar sessão</string>
+
+    <!-- Detalhe da viagem -->
+    <string name="back">Voltar</string>
+    <string name="trip_when">%1$s, das %2$s às %3$s</string>
+    <string name="map_illustrative">Mapa ilustrativo</string>
+    <string name="detected_mode">Modo detetado</string>
+    <string name="correct">Corrigir</string>
+    <string name="correct_title">Como fizeste esta viagem?</string>
+    <string name="distance">Distância</string>
+    <string name="duration">Duração</string>
+    <string name="emissions">Emissões</string>
+    <string name="gradient_description">%1$s de CO₂, severidade %2$s</string>
+    <string name="severity_label">Severidade: %1$s</string>
+    <string name="alternatives">Nesta rota, em alternativa</string>
+    <string name="your_trip">A tua viagem (%1$s)</string>
+    <string name="alternative_description">%1$s: %2$s, %3$s de CO₂</string>
+    <string name="no_alternatives">Já escolheste a opção mais limpa para esta rota.</string>
+    <string name="accept_challenge_with">Aceitar desafio: %1$s</string>
+
+    <!-- Evolução -->
+    <string name="emitted">Emitido</string>
+    <string name="avoided">Evitado</string>
+    <string name="avoided_caption">vs. fazer tudo de carro</string>
+    <string name="since_date">desde %1$s</string>
+    <string name="period_week">Semana</string>
+    <string name="period_month">30 dias</string>
+    <string name="period_all">Total</string>
+    <string name="chart_per_day">kg CO₂ por dia</string>
+    <string name="chart_per_week">kg CO₂ por semana</string>
+    <string name="chart_goal">meta</string>
+    <string name="chart_description">Gráfico das emissões. Total do período: %1$s</string>
+    <string name="vs_last_week">à semana passada</string>
+    <string name="vs_previous_30">aos 30 dias anteriores</string>
+    <string name="period_total">Total do período: %1$s</string>
+    <string name="period_total_goal">%1$s esta semana, para uma meta de %2$s</string>
+    <string name="period_total_all">Total desde o primeiro dia: %1$s</string>
+    <string name="by_mode">Por modo de transporte</string>
+    <string name="km_clean">%1$s sem emissões</string>
+    <string name="km_clean_caption">a pé e de bicicleta, desde o primeiro dia</string>
+
+    <!-- Trocas -->
+    <string name="swaps_subtitle">Sugestões para as rotas que fizeste nos últimos 7 dias.</string>
+    <string name="possible_saving">Se fizeres estas trocas</string>
+    <string name="saving_detail">por semana, %1$s da tua meta</string>
+    <string name="saving_none">Não há trocas por fazer</string>
+    <string name="challenges_accepted">Desafios aceites</string>
+    <string name="suggested_swaps">Trocas sugeridas</string>
+    <string name="no_swaps">Sem trocas por agora: nas tuas rotas recentes já escolheste a opção mais limpa.</string>
+    <string name="not_now">Agora não</string>
+    <string name="challenge_detail">%1$s poupa %2$s por viagem</string>
+    <string name="challenge_done">Cumprido</string>
+    <string name="challenge_pending">Por cumprir</string>
+    <string name="remove_challenge">Remover desafio</string>
+
+    <!-- Liga -->
+    <string name="invite">Convidar</string>
+    <string name="invite_text">Estou a medir a pegada de carbono das minhas deslocações com a Pegada. Junta-te à minha liga e vamos ver quem polui menos esta semana!</string>
+    <string name="group_invite_text">Criei uma liga na Pegada para compararmos a pegada de carbono das nossas deslocações. Junta-te ao grupo!</string>
+    <string name="weekly_league">Liga semanal</string>
+    <string name="league_rule">Ganha quem tiver a menor pegada</string>
+    <string name="ends_today">Termina hoje</string>
+    <plurals name="days_left">
+        <item quantity="one">Termina em %d dia</item>
+        <item quantity="other">Termina em %d dias</item>
+    </plurals>
+    <string name="podium_1">1</string>
+    <string name="podium_2">2</string>
+    <string name="podium_3">3</string>
+    <string name="position_text">Estás em %1$d.º lugar. Menos %2$s e passas %3$s.</string>
+    <string name="you_lead">Estás em 1.º lugar: tens a menor pegada da liga!</string>
+    <string name="since_always">Desde sempre</string>
+    <string name="you">Tu</string>
+    <string name="ranking_description">%1$d.º lugar, %2$s, %3$s de CO₂</string>
+    <plurals name="streak_days">
+        <item quantity="one">%d dia seguido dentro da meta</item>
+        <item quantity="other">%d dias seguidos dentro da meta</item>
+    </plurals>
+    <string name="achievements">Conquistas</string>
+    <string name="achievements_count">%1$d de %2$d</string>
+    <string name="achievement_on">%1$s, conquistada. %2$s</string>
+    <string name="achievement_off">%1$s, por conquistar. %2$s</string>
+    <string name="groups_title">Liga da turma ou da empresa</string>
+    <string name="groups_text">Cria um grupo e comparem a pegada de todos: ideal para desafios entre turmas ou equipas.</string>
+    <string name="create_group">Criar grupo</string>
+
+    <!-- Notificações -->
+    <string name="channel_trips">Viagens detetadas</string>
+    <string name="channel_trips_description">Avisos de viagens com uma alternativa mais limpa</string>
+    <string name="channel_challenges">Desafios</string>
+    <string name="channel_challenges_description">Quando cumpres um desafio de troca</string>
+    <string name="notif_trip_title">Viagem detetada: %1$s</string>
+    <string name="notif_trip_text">%1$s, %2$s de CO₂. Com %3$s poupavas %4$s.</string>
+    <string name="notif_challenge_title">Desafio cumprido!</string>
+    <string name="notif_challenge_text">%1$s: fizeste a troca (%2$s) e poupaste %3$s de CO₂.</string>
+</resources>
