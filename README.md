@@ -35,7 +35,8 @@ Room 2.6.1, Firebase BoM 33.7.0, JUnit 4.13.2). O Gradle descarrega-as no primei
 1. Android Studio → **Open** → pasta `PegadaEcologica` → esperar pelo *Gradle sync*.
 2. Correr `app` num emulador ou telemóvel com Android 8.0 (API 26) ou superior.
    Para ver as notificações, aceitar a permissão no ecrã de boas-vindas.
-3. No login, carregar em **Entrar com a conta de demonstração**.
+3. Sem Firebase: carregar em **Entrar com a conta de demonstração**. Com Firebase: **Criar conta**
+   com qualquer email e uma palavra-passe de 8 caracteres ou mais.
 
 Sem o ficheiro `google-services.json` a app compila e corre na mesma, com contas e liga de
 exemplo guardadas só em memória no telemóvel. A conta de demonstração só aparece neste modo:
@@ -50,7 +51,7 @@ Testes unitários (JUnit 4, sem emulador) em `app/src/test`: cálculo de emissõ
 sugestões, estatísticas, ranking, conquistas, validação de credenciais e repositórios em memória.
 
 - Android Studio: clique direito em `app/src/test` → *Run Tests*.
-- Terminal: `./gradlew test` (relatório em `app/build/reports/tests/`).
+- Terminal: `./gradlew test` (Windows: `gradlew.bat test`) (relatório em `app/build/reports/tests/`).
 
 ## Ligar o Firebase (uma vez, gratuito)
 
