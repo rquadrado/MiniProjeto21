@@ -12,7 +12,7 @@ Base de dados **sem custos**:
 
 As viagens nunca saem do telemóvel: para a liga só se envia o total.
 
-**Grupo 21** · Turno PL3 · Maria Terrinha (54321), Rodrigo Quadrado (54542), Ricardo Jeremias (53881)
+**Grupo 21** · Turno PL3 · Maria Terrinha (54321), Rodrigo Quadrado (54542), Ricardo Jeremias (53881), Afonso Cardoso (54046)
 
 **Relatório:** [`docs/relatorio.pdf`](docs/relatorio.pdf)
 
