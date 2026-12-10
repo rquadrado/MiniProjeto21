@@ -44,6 +44,8 @@ exemplo guardadas só em memória no telemóvel. A conta de demonstração só a
 
 **Dados de exemplo:** na primeira utilização, a base de dados local é preenchida com viagens de
 exemplo (`RoomTripRepository(…, true)` no `AppContainer`; pôr `false` para começar vazia).
+As viagens pertencem ao telemóvel, não à conta: uma conta nova criada neste telemóvel publica
+na liga o total destas viagens (cerca de um mês de exemplo).
 
 ## Testes
 
